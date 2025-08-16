@@ -2,6 +2,7 @@
   "name": "little-lemon-meta-frontend-capstone",
   "version": "0.2.0",
   "private": true,
+  "homepage": "https://Prashanthreddy1207.github.io/littleLemon",
   "author": "Jayanta Samaddar <jayanta@zenius.one>",
   "main": "index.js",
   "respository": "https://github.com/jayantasamaddar/little-lemon-meta-frontend-capstone.git",
@@ -24,7 +25,9 @@
     "test": "react-scripts test",
     "test:cv": "react-scripts test --coverage --verbose",
     "eject": "react-scripts eject",
-    "clean": "rm -rf coverage"
+    "clean": "rm -rf coverage",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
@@ -43,5 +46,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
